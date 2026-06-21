@@ -1,0 +1,30 @@
+loc_ID,county,Location,state,city_county,elevation.meters,chemotype,product
+B,Nevada,B,CA,Newtown,560,cult.mj,THC
+M,Nevada,M,CA,N_Bloomfield,970,cult.mj,THC
+UNR,,UNR,NV,Reno,1371,cult.hemp,CBD
+York feral,,York_NE,NE,York_NE,489,feral.hemp,NA
+CO Culitivators Eaton,,CO Cultivators Eaton,CO,Eaton,1472,cult.hemp,CBD
+Robertis,,Robertis,CA,Vinton,1488,cult.hemp,CBD
+CSU CDA Pueblo,,CSU CDA Pueblo,CO,Rocky Ford,1274,cult.hemp,seed.stock
+J,Nevada,J,CA,Dutch_flat,1122,cult.mj,THC
+Aurora feral,,Aurora_NE,NE,Aurora_NE,540,feral.hemp,NA
+De Witt feral,,Dewitt_NE,NE,Dewitt_NE,394,feral.hemp,NA
+starr farm (Hastings),,Hastings_NE,NE,Hastings_NE,587,cult.hemp,CBD
+Ball Farm ,,Ball Farm,CO,Lafayette,1591,cult.hemp,CBD
+P,Nevada,P,CA,Cedar_crest,671,cult.mj,THC
+De Witt farm,,Dewitt_NE,NE,Dewitt_NE,394,cult.hemp,CBD
+Daniels farm (columbus),,Columbus_NE,NE,Columbus_NE,446,cult.hemp,CBD
+Gibbon Feral,,Gibbon_NE,NE,Gibbon_NE,629,feral.hemp,NA
+columbus feral ,,Columbus_NE,NE,Columbus_NE,446,feral.hemp,NA
+Austin,,Austin,CO,La_Junta,1229,cult.hemp,CBD
+Stephens  farm (Gibbon),,Gibbon_NE,NE,Gibbon_NE,629,cult.hemp,CBD
+Hotchkiss.Yoav,,Hotchkiss.Yoav,CO,Hotchkiss,1713,cult.hemp,CBD
+Lacca,,Lacca,NV,Fallon,1208,cult.hemp,CBD
+Ardec,,Ardec,CO,Fort_Collins,1315,cult.hemp,seed.stock
+MG,Placer,MG,CA,Georgetown,618,cult.mj,THC
+A,,A,OR,Williams,501,cult.mj,THC
+Dave,,Dave,OR,Merlin,279,cult.mj,THC
+York farm (Terry),,York_NE,NE,York_NE,489,cult.hemp,CBD
+Pan,Nevada,Pan,CA,Nevada_co,477,cult.mj,THC
+Hastings feral,,Hastings_NE,NE,Hastings_NE,587,feral.hemp,NA
+vetter farm (Aurora):,,Aurora_NE,NE,Aurora_NE,540,cult.hemp,CBD
