@@ -41,7 +41,7 @@ R script used to generate analyses, summary statistics, tables, and figures repo
 
 ## Taxonomic Revisions and Data Processing
 
-Morphospecies assignments were revised following examination of voucher specimens and reference collections by Nevada State Entomologist Jeff Knight.
+Morphospecies assignments were revised following examination of voucher specimens and reference collections.
 
 The analytical dataset incorporates the following expert-informed revisions:
 
